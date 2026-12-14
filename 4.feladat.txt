@@ -1,0 +1,11 @@
+Az extrém programozás öt fő értéke:
+
+1. Kommunikáció: A fejlesztőknek folyamatosan kapcsolatot kell tartaniuk egymással. Így mindenki tisztában van a feladatokkal, és a problémák hamarabb megoldhatók.
+
+2. Egyszerűség: A programot úgy kell elkészíteni, hogy csak azokat a funkciókat tartalmazza, amelyekre valóban szükség van. Nem érdemes feleslegesen bonyolult megoldásokat alkalmazni.
+
+3. Visszajelzés: A fejlesztés során rendszeresen ellenőrizni kell az elkészült munkát, és visszajelzést kell kérni a megrendelőtől. Így időben kiderül, ha valami nem megfelelő, és lehetőség van a javításra.
+
+4. Bátorság: A fejlesztőknek merniük kell változtatni a programon, kijavítani a hibákat és elhagyni a rosszul működő megoldásokat. Fontos, hogy ne féljenek a szükséges módosításoktól.
+
+5. Tisztelet: A csapattagoknak tisztelniük kell egymás munkáját és véleményét. Mindenki munkája fontos a közös siker eléréséhez.
